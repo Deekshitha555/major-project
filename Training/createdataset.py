@@ -1,6 +1,6 @@
 import cv2
 import numpy as np
-
+import os
 background = None
 accumulated_weight = 0.5
 
@@ -43,7 +43,8 @@ def segment_hand(frame, threshold=25):
 cam = cv2.VideoCapture(0)
 
 num_frames = 0
-element = 'Z'
+element = 'Work'
+#'Yellow' Orange Red Pink Grey Brown doctor Help hurt Homesign Work
 num_imgs_taken = 0
 
 while True:
@@ -106,12 +107,33 @@ while True:
             
             # Displaying the thresholded image
             cv2.imshow("Thresholded Hand Image", thresholded)
+            #if num_imgs_taken <= 300:
+               # cv2.imwrite(r"D:\\Gesture\\Train\\"+str(element)+"\\" + str(num_imgs_taken+300) + '.jpg', thresholded)
+               # cv2.imwrite(r"Gestures\\train\\"+str(element)+"\\"+str(num_imgs_taken) + '.jpg', thresholded)
+               #save_path = r"D:\FINALMAJOR\Gestures\Train\\" + str(element)
+    
+              # if not os.path.exists(save_path):
+                 # os.makedirs(save_path)
+
+                  #file_name = os.path.join(save_path, str(num_imgs_taken) + ".jpg")
+    
+                  #saved = cv2.imwrite(file_name, thresholded)
+                  #print("Saved:", saved, "at", file_name)
+           # else:
+               # break
             if num_imgs_taken <= 300:
-                #cv2.imwrite(r"D:\\gesture\\train\\"+str(element)+"\\" + str(num_imgs_taken+300) + '.jpg', thresholded)
-                cv2.imwrite(r"gesture\\train\\"+str(element)+"\\"+str(num_imgs_taken) + '.jpg', thresholded)
+
+              base_path = r"D:\FINALMAJOR"
+              save_path = os.path.join(base_path, "Gestures", "Train", element)
+
+              os.makedirs(save_path, exist_ok=True)
+
+              file_path = os.path.join(save_path, str(num_imgs_taken) + ".jpg")
+
+              saved = cv2.imwrite(file_path, thresholded)
+              num_imgs_taken += 1
             else:
-                break
-            num_imgs_taken +=1
+              break
         else:
             cv2.putText(frame_copy, 'No hand detected...', (200, 400), cv2.FONT_HERSHEY_SIMPLEX, 1, (0,0,255), 2)
 

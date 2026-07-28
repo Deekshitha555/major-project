@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI Sign Language System</title>
+</head>
+
+<body style="background:black;color:white;text-align:center">
+
+    <h1>AI-Enabled Multilingual Assistive Communication System</h1>
+
+    <br>
+
+    <button onclick="loadModel('asl')"
+        style="padding:15px;font-size:18px;">American Sign Language</button>
+
+    <button onclick="loadModel('isl')"
+        style="padding:15px;font-size:18px;">Indian Sign Language</button>
+
+    <button onclick="loadModel('gestures')"
+        style="padding:15px;font-size:18px;">Gestures</button>
+
+    <br><br>
+
+    <h2>Camera Output</h2>
+
+    <img src="/video" width="800">
+
+    <script>
+        function loadModel(type) {
+            fetch("/" + type)
+                .then(response => response.text())
+                .then(data => alert(data));
+        }
+    </script>
+
+</body>
+
+</html>

@@ -76,4 +76,41 @@ This project was developed as part of a deep learning and computer vision explor
 
 Feel free to contribute and improve this project!
 
+PS D:\FINALMAJOR> & d:\FINALMAJOR\not\.venv\Scripts\Activate.ps1
+(.venv) PS D:\FINALMAJOR> cd phase2
+(.venv) PS D:\FINALMAJOR\phase2> cd Sign-Language-to-Text-and-Speech
+(.venv) PS D:\FINALMAJOR\phase2\Sign-Language-to-Text-and-Speech> python main.py
+Traceback (most recent call last):
+  File "D:\FINALMAJOR\phase2\Sign-Language-to-Text-and-Speech\main.py", line 2, in <module>
+    import cv2
+ModuleNotFoundError: No module named 'cv2'
+(.venv) PS D:\FINALMAJOR\phase2\Sign-Language-to-Text-and-Speech> python main.py
+Traceback (most recent call last):
+  File "D:\FINALMAJOR\phase2\Sign-Language-to-Text-and-Speech\main.py", line 2, in <module>
+    import cv2
+ModuleNotFoundError: No module named 'cv2'
+(.venv) PS D:\FINALMAJOR\phase2\Sign-Language-to-Text-and-Speech> .\venv\Scripts\activate
+(venv) PS D:\FINALMAJOR\phase2\Sign-Language-to-Text-and-Speech> python main.py
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERERR
+W0000 00:00:1772180947.141192   14628 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1772180947.186639   24208 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedbaERR
+W0000 00:00:1772180947.141192   14628 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+ERR
+ERR
+W0000 00:00:1772180947.141192   14628 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1772180947.186639   24208 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+(venv) PS D:\FINALMAJOR\phase2\Sign-Language-to-Text-and-Speech> python main.py
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1772244119.257915   18980 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1772244119.318291   18980 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+(venv) PS D:\FINALMAJOR\phase2\Sign-Language-to-Text-and-Speech>
+
+
+
+
+
+
+
  
